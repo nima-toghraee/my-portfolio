@@ -1,5 +1,11 @@
-import { redirect } from "next/navigation";
+"use client";
+
+import { useEffect } from "react";
 
 export default function Page() {
-  redirect("/fa");
+  useEffect(() => {
+    window.location.href = "/fa";
+  }, []);
+
+  return null;
 }

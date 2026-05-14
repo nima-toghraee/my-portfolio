@@ -3,6 +3,16 @@ import { notFound } from "next/navigation";
 import { getTranslations, getLocale } from "next-intl/server";
 import Image from "next/image";
 
+export function generateStaticParams() {
+  const locales = ["en", "fa"];
+
+  return locales.flatMap((lang) =>
+    projects.map((project) => ({
+      lang,
+      slug: project.slug,
+    })),
+  );
+}
 interface ProjectDetailProps {
   params: Promise<{
     slug: string;
