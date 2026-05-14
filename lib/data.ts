@@ -1,3 +1,14 @@
+type Project = {
+  key: string;
+  slug: string;
+  link?: string;
+  screenshots?: string[];
+  video?: string;
+  tech?: string[];
+  github?: string;
+  live?: string;
+};
+
 export const profile = {
   name: "Nima toghraee",
   title: "Frontend Developer",
@@ -43,12 +54,12 @@ export const skills = [
 
 ;
 
-export const projects = [
+export const projects: Project[] = [
   {
     key: "eduPlatform",
     link: "#",
     screenshots: [],
-    video: [],
+    video: "",
     slug: "edu-platform",
     tech: ["Next.js","Node.js","Express","MySQL","Tailwind"],
 
@@ -66,7 +77,7 @@ export const projects = [
       "/project/school.png",
       "/project/assigment.png",
     ],
-    video: [],
+    video: "",
 slug: "teachers-app",
   },
 ];
